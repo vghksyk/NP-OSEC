@@ -1,2 +1,2 @@
-V1.4.1 Cross-system pilot
-基於可取得的 V1.3.1 GA4 原始碼，新增 MY80、MY81；202題。未取得先前 V1.4 Pilot 原始碼，重新實作未辨識自由問句不扣分及安全文字顯示。保留原有規則式問診，不使用付費 AI。原有病例資料未改（版本字串除外）。新增病例為考生回憶方向延伸，非官方答案。既有評分不驗證處置順序或自由文字DD，須人工審閱。未做完整瀏覽器測試。
+V1.5: preserves 202 original cases; adds 8 separate sequential anesthesia scenarios. Self-assessment only; no paid API. Source: unofficial recollections 2021–2023; educational additions not guideline-verified. Deploy all files.
+V1.6: learning.html 新增影片索引與本機自評弱項。僅確認一部影片，未取得字幕。保留原題庫。
