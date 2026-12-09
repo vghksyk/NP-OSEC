@@ -97,7 +97,7 @@
     root.replaceChildren();
     const header=el('div',null,'r-header',root), title=el('div',null,'',header);
     el('div','POST-STATION REASONING','r-eyebrow',title);el('h2','把線索連成臨床判斷','',title);
-    el('div','V1.8','r-version',header);
+    el('div','V1.8.1','r-version',header);
     el('p','選一個 diagnosis，回看病史、PE 與檢查如何支持它；也想想哪些資料解釋不足、還缺什麼。','small',root);
     const tabs=el('div',null,'r-tabs',root);tabs.setAttribute('aria-label','解析來源');
     for(const [id,label] of [['reference','參考解析'],['mine','我的推理']]) {
@@ -330,7 +330,7 @@
     const lab=el('label','用一句話記下漏掉的線索或太早下結論的地方。','small',details),input=el('textarea',null,'r-feedback',lab);input.setAttribute('aria-label','本題反思');input.maxLength=3000;input.value=active.draft.reflection||'';input.placeholder='例如：先確認時間軸，再用 PE 和檢查比較兩個最重要的 DD。';input.oninput=()=>{active.draft.reflection=input.value;save();};
   }
   function download() {
-    const lines=['NP OSCE Leader V1.8｜考後推理紀錄',active.c.id+'｜'+active.c.patient,'主訴：'+active.c.chief,'參考診斷：'+active.c.dx,'匯出時間：'+new Date().toISOString(),''];
+    const lines=['NP OSCE Leader V1.8.1｜考後推理紀錄',active.c.id+'｜'+active.c.patient,'主訴：'+active.c.chief,'參考診斷：'+active.c.dx,'匯出時間：'+new Date().toISOString(),''];
     lines.push('【揭曉前的推理】',active.draft.firstThought||'未填寫','');
     if(active.snapshot.mode!=='review') {
       lines.push('【當時作答】','Diagnosis：'+(active.snapshot.asked?.dx?.choice||'未作答'),'Supporting evidence：'+(active.snapshot.asked?.dx?.support||'未填寫'),'Dangerous DD：'+(active.snapshot.asked?.dx?.ddx||'未填寫'),'');

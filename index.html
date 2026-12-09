@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#244f82">
-<title>NP OSCE Leader｜V1.8 臨床推理解析</title>
+<title>NP OSCE Leader｜V1.8.1 臨床推理解析</title>
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -61,7 +61,7 @@ select,textarea,input[type="text"]{width:100%;padding:11px;border:1px solid var(
 <div class="byline" style="line-height:1.65;margin-top:5px">
   臨床發想｜<b>台北慈濟醫院 專科護理師護理長 鄭介炬</b><br>
   原型設計暨後續開發執行｜<b>奇美醫院加護醫學部 專科護理師 洪苡瑾</b>
-</div></div></div><div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end"><div class="badge">202 cases</div><div class="badge"><b>Build V1.8</b></div></div></div>
+</div></div></div><div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end"><div class="badge">202 cases</div><div class="badge"><b>Build V1.8.1</b></div></div></div>
 
 <section id="setup" class="card">
 <h2>模式</h2>
@@ -74,7 +74,7 @@ select,textarea,input[type="text"]{width:100%;padding:11px;border:1px solid var(
 <div id="caseStyles" class="grid3">
 <button class="active" data-v="all">📚 全部題目<br><span class="small">一般＋模糊情境</span></button>
 <button data-v="mystery">🕵️ 模糊題<br><span class="small">不先送診斷線索</span></button>
-<button data-v="cross">跨系統 Challenge<br><span class="small">115年度延伸</span></button><button data-v="challenge">🧠 Challenge<br><span class="small">V1.8 新增高難度題</span></button>
+<button data-v="cross">跨系統 Challenge<br><span class="small">115年度延伸</span></button><button data-v="challenge">🧠 Challenge<br><span class="small">V1.8.1 新增高難度題</span></button>
 </div>
 <h3>科別</h3><button id="anesOpen" type="button" style="width:100%;margin-bottom:10px">💉 麻醉科｜連續病程 OSCE</button>
 <div id="tracks" class="grid4">
@@ -87,8 +87,8 @@ select,textarea,input[type="text"]{width:100%;padding:11px;border:1px solid var(
 <select id="historyFramework"><option>OLD CARTS</option><option>LQQOPERA</option><option>DEMP FAST</option><option>HEENT-HLUGE</option><option>PEDS：SAMPLE＋Birth／Feeding／Vaccine／Development</option><option selected>不提示／自由問診</option></select><div class="small" style="margin-top:5px">只作為你的腦內 checklist，不影響 scoring，也不要求照順序問。</div>
 <h3>題目</h3><select id="caseSelect"></select>
 <div class="grid2" style="margin-top:8px"><button id="randomBtn">🎲 隨機換題</button><button id="startBtn" class="primary">開始</button></div>
-<div class="notice" style="margin-top:10px"><b>📝 Scratchpad：</b>不用把病人回答重新打一遍。History／PE／Investigation 得到資料後，按 📌 即可抄進小抄；是否要記由你決定，系統不會自動整理。<br><br><b>🧠 Challenge：</b>V1.8 新增 49 題，以非典型表現、diagnostic trap、time-critical decision 為主；不是單純換年齡重複同一題。<br><br><b>🕵️ 模糊題：</b>主訴只提供病人／家屬會說的內容，不先給疾病名稱或經典 triad；需靠 History、PE 與檢查逐步辨認。Real OSCE 題目下拉選單也會隱藏病例標題，避免開始前被劇透。<br><br><b>操作方式：</b>預設問題請直接點一下；若要補問預設外的內容，可在下方自由輸入，電腦版按 Enter 送出。</div><h3>考場鈴聲</h3><label><input type="checkbox" id="bellToggle" checked> 剩 2 分鐘單響；時間到雙響</label>
-<div class="notice" style="margin-top:12px"><b>Real OSCE 規則：</b><br><b>V1.8 新增：</b>202 題逐條 DD 解析、先想再看、逐條線索帶讀與推理連線。<br><br>History 核心題與最後 report 使用同一組完整問句，不再顯示「說話／trigger」等內部簡寫。<br><br>每題所有核心 History／PE／Investigation／Management 都一定會存在於可選範圍，只是會和大量干擾選項混在一起。自訂輸入只是額外追問，不再用來補系統漏題。Communication 為 optional bonus，不完成不扣核心分。<br><br>你問什麼，病人才回答什麼。沒有綠燈、沒有「還差幾題」、沒有系統提示。按「結束 History／進下一階段」後就不能回頭；漏掉的資料到最後才會揭曉。</div>
+<div class="notice" style="margin-top:10px"><b>📝 Scratchpad：</b>不用把病人回答重新打一遍。History／PE／Investigation 得到資料後，按 📌 即可抄進小抄；是否要記由你決定，系統不會自動整理。<br><br><b>🧠 Challenge：</b>V1.5 新增 49 題，以非典型表現、diagnostic trap、time-critical decision 為主；不是單純換年齡重複同一題。<br><br><b>🕵️ 模糊題：</b>主訴只提供病人／家屬會說的內容，不先給疾病名稱或經典 triad；需靠 History、PE 與檢查逐步辨認。Real OSCE 題目下拉選單也會隱藏病例標題，避免開始前被劇透。<br><br><b>操作方式：</b>預設問題請直接點一下；若要補問預設外的內容，可在下方自由輸入，電腦版按 Enter 送出。</div><h3>考場鈴聲</h3><label><input type="checkbox" id="bellToggle" checked> 剩 3 分鐘單響；時間到雙響</label>
+<div class="notice" style="margin-top:12px"><b>Real OSCE 規則：</b><br><b>V1.8.1 新增：</b>202 題逐條 DD 解析、先想再看、逐條線索帶讀與推理連線。<br><br>History 核心題與最後 report 使用同一組完整問句，不再顯示「說話／trigger」等內部簡寫。<br><br>每題所有核心 History／PE／Investigation／Management 都一定會存在於可選範圍，只是會和大量干擾選項混在一起。自訂輸入只是額外追問，不再用來補系統漏題。Communication 為 optional bonus，不完成不扣核心分。<br><br>你問什麼，病人才回答什麼。沒有綠燈、沒有「還差幾題」、沒有系統提示。按「結束 History／進下一階段」後就不能回頭；漏掉的資料到最後才會揭曉。</div>
 </section>
 
 <section id="prep" class="card hidden">
@@ -123,7 +123,7 @@ select,textarea,input[type="text"]{width:100%;padding:11px;border:1px solid var(
 <div class="card grid2"><button id="retryBtn">同題再考</button><button id="nextBtn" class="primary">下一題</button></div>
 </section>
 
-<footer>教育訓練用途，非衛福部官方題庫或正式評分系統。<br><span class="small">本網站使用 GA4 統計網站流量與操作事件；不主動傳送姓名、Email、自由輸入問句、Communication 文字或 Scratchpad 內容。</span>｜NP OSCE Leader V1.8｜Real OSCE Mode<br><b><div class="small" style="margin-top:10px;line-height:1.7">
+<footer>教育訓練用途，非衛福部官方題庫或正式評分系統。<br><span class="small">本網站使用 GA4 統計網站流量與操作事件；不主動傳送姓名、Email、自由輸入問句、Communication 文字或 Scratchpad 內容。</span>｜NP OSCE Leader V1.8.1｜Real OSCE Mode<br><b><div class="small" style="margin-top:10px;line-height:1.7">
 臨床發想：台北慈濟醫院 專科護理師護理長 鄭介炬<br>
 原型設計暨後續開發執行：奇美醫院加護醫學部 專科護理師 洪苡瑾
 </div>
@@ -142,7 +142,7 @@ const PED_TEST_POOL=["POC glucose", "CBC with differential", "Na/K/Cl/HCO₃", "
 const PED_PLAN_POOL=["先處理 ABC 並使用 age-appropriate equipment", "持續 SpO₂ / cardiorespiratory monitoring", "依體重建立藥物與輸液劑量", "建立 IV / IO access", "需要時給 supplemental oxygen", "若 poor perfusion / shock，給 isotonic fluid bolus 並頻繁 reassess", "評估口服、NG 或 IV hydration", "處理 hypoglycemia 並重測 glucose", "依 protocol 給 weight-based benzodiazepine", "持續 seizure 給 second-line antiseizure medication", "準備 PICU / airway escalation", "給 dexamethasone", "給 nebulized epinephrine", "反覆／連續 SABA + ipratropium", "給 systemic corticosteroid", "重症 asthma 考慮 IV magnesium", "立即 IM epinephrine（weight-based）", "依 PALS protocol 處理 SVT", "不穩定 SVT synchronized cardioversion", "依感染情境給 empiric IV antibiotics", "安排 pediatric surgery consultation", "安排 pediatric hematology/oncology consultation", "安排 pediatric cardiology consultation", "啟動 child protection / mandatory reporting", "提供 caregiver safety-net 與 return precautions", "只因孩子哭鬧就把 tachycardia 當正常", "未依體重就直接套用成人劑量", "先做完整影像再處理 ABC"];
 const ALL_DX=["後循環缺血性腦中風", "急性膽管炎合併敗血症", "急性下壁 STEMI", "肺栓塞", "泌尿道感染併敗血性休克", "上消化道出血", "高血鉀合併心電圖變化", "糖尿病酮酸中毒", "COPD 急性惡化合併高碳酸血症", "重症氣喘急性發作", "急性心因性肺水腫", "細菌性腦膜炎", "重度低血糖", "高滲透壓高血糖狀態 HHS", "症狀性重度低血鈉", "甲狀腺風暴", "腎上腺危象", "過敏性休克", "感染性心內膜炎", "心包填塞", "急性主動脈剝離", "高血壓急症", "食道胃靜脈曲張出血", "自發性細菌性腹膜炎 SBP", "急性胰臟炎", "阻塞性急性腎損傷", "化膿性關節炎", "嗜中性白血球低下發燒", "肌無力危象", "癲癇重積狀態", "馬尾症候群", "胰頭癌造成阻塞性黃疸", "急性闌尾炎", "小腸阻塞", "術後吻合口滲漏合併腹腔感染", "張力性氣胸", "急性肢體缺血", "術後肺栓塞", "腹主動脈瘤破裂", "急性膽囊炎", "消化性潰瘍穿孔", "嵌頓／絞窄性腹股溝疝氣", "急性腸繫膜缺血", "壞死性筋膜炎", "急性筋膜室症候群", "股骨頸骨折", "脾臟破裂造成腹腔內出血", "肝臟裂傷合併出血性休克", "硬腦膜外血腫", "慢性硬腦膜下血腫", "開放性脛骨骨折", "吸入性損傷合併燒傷", "術後出血性休克", "腹部傷口裂開合併內臟外露 evisceration", "感染性阻塞性尿路結石", "睪丸扭轉", "Fournier gangrene", "術後頸部血腫造成 airway compromise", "大量血胸持續出血", "Boerhaave syndrome 食道破裂", "重鬱症合併高度自殺風險", "躁症發作", "思覺失調症急性惡化合併暴力風險", "譫妄", "酒精戒斷症候群", "恐慌發作", "創傷後壓力症候群 PTSD", "強迫症 OCD", "邊緣型人格障礙危機合併自傷風險", "疑自殺性藥物過量", "惡性症候群 NMS", "血清素症候群", "鋰鹽中毒", "神經性厭食症合併醫療不穩定", "興奮劑誘發精神病", "產後精神病", "老年重鬱症合併認知症狀", "失智症合併行為與心理症狀 BPSD", "緊張症 catatonia", "急性躁動需先進行安全與病因評估", "決策能力需進一步評估", "精神病合併治療拒絕，需評估能力與風險", "青少年憂鬱合併自殺風險", "親密關係暴力 IPV 高度疑慮", "性侵後急性創傷反應，需要創傷知情照護", "輕躁症／躁症光譜需評估", "身體症狀障礙", "廣泛性焦慮症", "抗精神病藥相關 akathisia", "路易氏體失智症可能性高", "壺腹癌造成阻塞性黃疸", "急性細支氣管炎（bronchiolitis）", "中度至重度 croup", "嚴重氣喘急性發作", "社區型細菌性肺炎", "小月齡發燒嬰兒：需排除 serious bacterial infection", "單純性熱性痙攣（simple febrile seizure）", "兒童 convulsive status epilepticus", "急性腸胃炎併中度至重度脫水", "腸套疊（intussusception）", "兒童糖尿病酮酸中毒（DKA）", "症狀性低血糖", "兒童 anaphylaxis", "嬰兒 supraventricular tachycardia（SVT）", "Kawasaki disease", "febrile UTI / pyelonephritis", "immune thrombocytopenia（ITP）", "acute leukemia 高度懷疑", "新生兒高膽紅素血症：需風險分層", "neonatal sepsis", "foreign body aspiration", "acetaminophen overdose", "疑似 non-accidental injury / child abuse", "testicular torsion", "兒童 nephrotic syndrome", "IgA vasculitis（Henoch-Schönlein purpura）", "epiglottitis / supraglottitis with threatened airway", "兒童部分厚度燙傷", "hypertrophic pyloric stenosis"];
 
-const APP_BUILD="V1.8";
+const APP_BUILD="V1.8.1";
 function analyticsEvent(name,params={}){
   try{
     if(typeof gtag!=="function") return;
@@ -175,7 +175,7 @@ function show(id){["setup","prep","station","report"].forEach(x=>document.getEle
 function fmt(s){s=Math.max(0,s);return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
 function ensureAudio(){try{if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==="suspended")audioCtx.resume()}catch(e){}}
 function ring(kind="single"){if(!document.getElementById("bellToggle")?.checked||mode==="review")return;ensureAudio();function tone(base){let t=audioCtx.currentTime,g=audioCtx.createGain();g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.22,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+.7);g.connect(audioCtx.destination);[1,1.5,2].forEach((m,i)=>{let o=audioCtx.createOscillator(),gg=audioCtx.createGain();o.frequency.value=base*m;gg.gain.value=i?0.18:.7;o.connect(gg);gg.connect(g);o.start(t);o.stop(t+.7)})}tone(820);if(kind==="double")setTimeout(()=>tone(700),500)}
-function runTimer(el,seconds,onEnd){let n=seconds,node=document.getElementById(el),rang=false;node.textContent=fmt(n);let i=setInterval(()=>{n--;node.textContent=fmt(n);if(el==="stationTimer"&&n===120&&!rang){rang=true;node.classList.add("warn");ring()}if(el==="prepTimer"&&n<=30)node.classList.add("warn");if(n<=0){clearInterval(i);if(el==="stationTimer"){ring("double");setTimeout(()=>onEnd&&onEnd(),850)}else onEnd&&onEnd()}},1000);if(el==="prepTimer")prepInt=i;else stationInt=i}
+function runTimer(el,seconds,onEnd){let n=seconds,node=document.getElementById(el),rang=false;node.textContent=fmt(n);let i=setInterval(()=>{n--;node.textContent=fmt(n);if(el==="stationTimer"&&n===180&&!rang){rang=true;node.classList.add("warn");ring()}if(el==="prepTimer"&&n<=30)node.classList.add("warn");if(n<=0){clearInterval(i);if(el==="stationTimer"){ring("double");setTimeout(()=>onEnd&&onEnd(),850)}else onEnd&&onEnd()}},1000);if(el==="prepTimer")prepInt=i;else stationInt=i}
 
 document.querySelectorAll("#modes button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#modes button").forEach(x=>x.classList.remove("active"));b.classList.add("active");mode=b.dataset.v;analyticsEvent("mode_select",{mode});refill();randomCase()});
 document.querySelectorAll("#caseStyles button").forEach(b=>b.onclick=()=>{
@@ -225,7 +225,7 @@ document.getElementById("enterBtn").onclick=()=>{
 function startStation(){
   stage=0;finished=false;asked={history:[],exam:[],tests:[],plans:[],comm:[]};errors=[];pinnedNotes=[];
   show("station");
-  document.getElementById("stationMeta").textContent=trackName(current.track)+"｜"+current.category+"｜Data V1.8";
+  document.getElementById("stationMeta").textContent=trackName(current.track)+"｜"+current.category+"｜Data V1.8.1";
   document.getElementById("stationPatient").textContent=current.patient;
   document.getElementById("stationChief").textContent="主訴："+current.chief;
   const prep=document.getElementById("prepNotes")?.value||"";
@@ -871,7 +871,7 @@ function finish(timeout=false){
     core_score:raw
   });
   document.getElementById("reportTitle").textContent=current.id+"｜"+current.title;document.getElementById("reportDx").innerHTML=`標準核心診斷：<b>${current.dx}</b>`;document.getElementById("reportScore").textContent=raw;
-  document.getElementById("reportSummary").innerHTML=`<div class="small">程式版本：V1.8｜原題庫資料沿用</div><div class="${raw>=60?"ok":"bad"}"><b>${raw>=60?"訓練達標":"訓練未達標"}</b></div><div class="small">Core score ${raw}/100｜History ${h.got}/${h.total}｜PE/MSE ${e.got}/${e.total}｜Tests ${t.got}/${t.total}｜Diagnosis ${dxCorrect?"✓":"✗"}｜Management ${planHits}/${correctPlans.length}｜Communication bonus +${commBonus}/5｜低價值／無關問題 ${errors.length}</div>`;
+  document.getElementById("reportSummary").innerHTML=`<div class="small">程式版本：V1.8.1｜原題庫資料沿用</div><div class="${raw>=60?"ok":"bad"}"><b>${raw>=60?"訓練達標":"訓練未達標"}</b></div><div class="small">Core score ${raw}/100｜History ${h.got}/${h.total}｜PE/MSE ${e.got}/${e.total}｜Tests ${t.got}/${t.total}｜Diagnosis ${dxCorrect?"✓":"✗"}｜Management ${planHits}/${correctPlans.length}｜Communication bonus +${commBonus}/5｜低價值／無關問題 ${errors.length}</div>`;
   document.getElementById("missed").innerHTML=misses.length?misses.map(x=>`<div class="bad" style="margin:6px 0">• ${x}</div>`).join(""):'<div class="ok">核心資料都有問到。</div>';
   document.getElementById("errors").innerHTML=errors.length?unique(errors).slice(0,20).map(x=>`<div class="resultbox">${x}</div>`).join(""):'<div class="ok">沒有明顯低價值選擇。</div>';
   document.getElementById("key").innerHTML=`<b>History：</b>${current.history.filter(x=>x[2]).map(x=>x[0]).join("<br>• ")}<hr><b>PE/MSE：</b>${current.exam.filter(x=>x[2]).map(x=>x[0]).join("、")}<hr><b>Investigation：</b>${current.tests.filter(x=>x[2]).map(x=>x[0]).join("、")}<hr><b>Management：</b>${correctPlans.join(" → ")}<hr>${current.pearls.map(x=>"• "+x).join("<br>")}`;
@@ -880,7 +880,7 @@ function finish(timeout=false){
 function reviewCase(){current=CASES.find(c=>c.id===document.getElementById("caseSelect").value);document.getElementById("reportTitle").textContent=current.id+"｜"+current.title;document.getElementById("reportDx").innerHTML=`標準核心診斷：<b>${current.dx}</b>`;document.getElementById("reportScore").textContent="—";document.getElementById("reportSummary").innerHTML="<div class='small'>Review mode</div>";document.getElementById("missed").innerHTML="";document.getElementById("errors").innerHTML="";document.getElementById("key").innerHTML=`<b>History：</b>${current.history.map(x=>x[0]+" → "+x[1]).join("<br>")}<hr><b>PE/MSE：</b>${current.exam.map(x=>x[0]+" → "+x[1]).join("<br>")}<hr><b>Tests：</b>${current.tests.map(x=>x[0]+" → "+x[1]).join("<br>")}<hr><b>Management：</b>${current.plan.map(x=>(x[1]?"✅ ":"⚠️ ")+x[0]).join("<br>")}`;show("report");window.NPReasoning?.open(current,{mode:"review",asked:null,finished:true});}
 document.getElementById("retryBtn").onclick=()=>{show("setup");document.getElementById("caseSelect").value=current.id};
 document.getElementById("nextBtn").onclick=()=>{show("setup");randomCase()};
-refill();randomCase();document.title="NP OSCE Leader V1.8｜202 Cases";
+refill();randomCase();document.title="NP OSCE Leader V1.8.1｜202 Cases";
 </script>
 <script>document.getElementById("anesOpen").onclick=()=>location.href="anesthesia.html";</script><script src="reasoning-reference.js"></script>
 <script src="reasoning.js"></script>
