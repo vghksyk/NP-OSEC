@@ -45,14 +45,14 @@
     el('p','逐項對照後自行勾選；這是學習紀錄，不是正式口試分數或自動臨床評分。',r,'notice');
     if(c[4]){el('p',c[4].origin+' '+c[4].reviewStatus,r,'small');const a=el('a','閱讀本題完整參考說明（Markdown）',r);a.href='Anesthesia_2026_Graves_Reference.md';a.target='_blank';a.rel='noopener';}
     const controls=el('div',null,r,'actions');let expanded=false;btn('展開全部題目',e=>{expanded=!expanded;r.querySelectorAll('details.stage-report').forEach(d=>d.open=expanded);e.currentTarget.textContent=expanded?'收起全部題目':'展開全部題目';},controls,'secondary');
-    const items=c[3].flatMap(q=>q[2]),checks=[];const score=el('div','自評 0／'+items.length,r,'score');score.id='self-score';const storageMessage=el('p','勾選後儲存於此瀏覽器，供弱項複習使用。',r,'small');storageMessage.setAttribute('role','status');
-    function save(){score.textContent='自評 '+checks.filter(v=>v.checked).length+'／'+checks.length;try{localStorage.setItem('anes-weak-'+c[0],JSON.stringify(checks.map((v,k)=>({item:items[k],passed:v.checked}))));storageMessage.textContent='已儲存本題自評紀錄。';}catch(e){storageMessage.textContent='此瀏覽器無法儲存；本次自評僅保留在畫面，離開前請自行保留。';}}
+    const items=c[3].flatMap(q=>q[2]),checks=[];const score=el('div','自評 0／'+items.length,r,'score');score.id='self-score';
+    function save(){score.textContent='自評 '+checks.filter(v=>v.checked).length+'／'+checks.length;}
     c[3].forEach((q,j)=>{
       const detail=el('details',null,r,'stage-report');el('summary',q[1],detail);el('p',q[0],detail,'small');
       if(mode!=='review'){el('b','你的回答',detail);el('p',answers[j]||'未作答',detail,'response');}
       q[2].forEach(item=>{const label=el('label',null,detail,'check-row'),check=el('input',null,label);check.type='checkbox';check.setAttribute('aria-label',item);checks.push(check);check.onchange=save;el('span',item,label);});teaching(detail,q,false);
     });
-    const actions=el('div',null,r,'actions');const learn=el('a','麻醉科弱項複習',actions);learn.href='learning.html';btn('返回選題',()=>{$('report').hidden=true;$('setup').hidden=false;window.scrollTo({top:0,behavior:'smooth'});},actions,'secondary');window.scrollTo({top:0,behavior:'smooth'});
+    const actions=el('div',null,r,'actions');btn('返回選題',()=>{$('report').hidden=true;$('setup').hidden=false;window.scrollTo({top:0,behavior:'smooth'});},actions,'secondary');window.scrollTo({top:0,behavior:'smooth'});
   }
   const random=el('option','Mystery 隨機',$('pick'));random.value='random';
   cases.forEach((x,j)=>{const option=el('option','案例 '+(j+1)+'｜'+x[2]+(x[4]?.shortTitle?'｜'+x[4].shortTitle:''),$('pick'));option.value=String(j);});$('pick').value='random';
